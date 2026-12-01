@@ -7,6 +7,7 @@ public class Program {
 
         Orang ani = new Orang("Ani");
         Orang budi = new Orang("Budi");
+        
 
         ani.peliharaHewan(kucingKampung);
         budi.peliharaHewan(lumbaLumba);

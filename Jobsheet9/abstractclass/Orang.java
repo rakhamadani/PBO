@@ -19,3 +19,4 @@ public class Orang {
         System.out.println("---------------------------------------");
     }
 }
+
