@@ -18,7 +18,7 @@ public class PermanentEmployee extends Employee implements Payable {
 
     @Override 
     public int getPaymentAmount() {
-        return salary;
+        return (int) (salary + 0.05 * salary);
     }
 
     @Override 
